@@ -1,0 +1,7 @@
+{
+  "protocol": 1,
+  "repository": "https://github.com/CASTAR001/codex-sci-loop",
+  "revision": "f7fac6aea289d26af84727c53f98293054bdb3d4",
+  "path": "plugins/codex-sci-loop/scripts/exchange.py",
+  "sha256": "80089a542855ec70d92089b35de228179b8c9967fce9005d896fd678403853b2"
+}

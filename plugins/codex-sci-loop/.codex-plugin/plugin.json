@@ -1,0 +1,27 @@
+{
+  "id": "codex-sci-loop",
+  "name": "codex-sci-loop",
+  "version": "1.5.0-alpha.2",
+  "description": "Keep project decisions, completed actions, requirement changes and the next step.",
+  "author": {
+    "name": "CASTAR001"
+  },
+  "repository": "https://github.com/CASTAR001/codex-sci-loop",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Task Checkpoints",
+    "shortDescription": "Save and resume everyday tasks.",
+    "longDescription": "Keep task checkpoints in your working folder. Add repeatable checks or a review when the task needs evidence.",
+    "developerName": "CASTAR001",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Record what we changed, why, and what comes next.",
+      "Resume my task from its checkpoint.",
+      "Update the plan with my new constraint."
+    ]
+  }
+}

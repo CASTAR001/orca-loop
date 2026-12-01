@@ -1,0 +1,6 @@
+.ai-loop/
+__pycache__/
+*.py[cod]
+node_modules/
+*.tgz
+.DS_Store

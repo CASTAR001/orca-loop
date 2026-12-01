@@ -1,0 +1,11 @@
+{
+  "protocol": 1,
+  "repository": "https://github.com/CASTAR001/codex-sci-loop",
+  "revision": "f7fac6aea289d26af84727c53f98293054bdb3d4",
+  "path": "plugins/codex-sci-loop/scripts/project_loop.py",
+  "sha256": "7971ec6fe893c3f713a9a4f8eb34170db334e4c1e8ebfb0ae12415337d235a40",
+  "dependencies": {
+    "project_store.py": "118a7f013f13cbf992fe77224591b3e2811e0d8d83ddabee0a71fba9d0953793",
+    "worktree_links.py": "bdc0f212813f4d564bf63cc42bd96a6b27514eaf3d6ae79864463fc1e10d2a19"
+  }
+}
